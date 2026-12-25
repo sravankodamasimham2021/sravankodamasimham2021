@@ -1,16 +1,17 @@
 
-# Hi there, I'm Kodamasimham Sravan 👋
+# Hi, I'm Sravan Kodamasimham 👋
 
-### Aspiring Java Full Stack Developer | B.Tech CSE 2027
+### B.Tech CSE 2027 | Aspiring Software Developer
 
-I'm a Computer Science Engineering student at Bharath Institute of Higher Education and Research, Chennai. I enjoy building responsive web applications and solving real-world problems using technology.
+I enjoy building responsive web applications and solving real-world problems through software development and machine learning.
 
 ## 🚀 About Me
 
-- 🎓 B.Tech Computer Science Engineering — 2027
-- 💻 Interested in Java, Frontend and Full Stack Development
-- 🌱 Currently improving my Java, Spring Boot and DSA skills
-- 🔍 Open to internships and fresher opportunities
+- 🎓 Pursuing B.Tech CSE at BIHER, Chennai
+- 🌾 Developed AgriSense Cloud as part of an academic team project
+- 🌐 Built and deployed a Weather Application and Personal Portfolio
+- 💻 Currently learning Java, Spring Boot, REST APIs and DSA
+- 🎯 Open to software development internships and fresher opportunities
 
 ## 🛠️ Technical Skills
 
