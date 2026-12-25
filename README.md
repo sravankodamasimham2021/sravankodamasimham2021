@@ -25,8 +25,15 @@ I'm a Computer Science Engineering student at Bharath Institute of Higher Educat
 
 ## 📂 Featured Projects
 
+
 ### 🌾 AgriSense Cloud
-An agricultural analytics project using machine learning for crop yield prediction, leaf disease detection and vegetation analysis.
+
+An intelligent agricultural analytics platform using machine learning for crop yield prediction, leaf disease detection and satellite-based vegetation analysis.
+
+**Tech Stack:** Python, Streamlit, TensorFlow, Scikit-learn, FastAPI
+
+[💻 View Source Code](https://github.com/sravankodamasimham2021/AgriSense-Cloud)
+
 
 ### 🌦️ Weather Application
 A web application for displaying weather information.
