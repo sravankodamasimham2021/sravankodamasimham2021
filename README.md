@@ -1,17 +1,17 @@
 
-# Hi, I'm Sravan Kodamasimham 👋
+## Hi, I'm Sravan Kodamasimham 👋
 
-### B.Tech CSE 2027 | Aspiring Software Developer | Java, Python, JavaScript & SQL | Frontend Development | Open to Work
+Aspiring Software Developer | B.Tech CSE 2027
 
 I enjoy building responsive web applications and solving real-world problems through software development and machine learning.
 
 ## 🚀 About Me
 
-- 🎓 Pursuing B.Tech CSE at BIHER, Chennai
-- 🌾 Developed AgriSense Cloud as part of an academic team project
-- 🌐 Built and deployed a Weather Application and Personal Portfolio
-- 💻 Currently learning Java, Spring Boot, REST APIs and DSA
-- 🎯 Open to software development internships and fresher opportunities
+- 🎓 B.Tech Computer Science and Engineering | 2027
+- 💻 Interested in Software Engineering and Web Development
+- 🌱 Currently learning Java, Spring Boot and DSA
+- 🚀 Building practical applications using Python and JavaScript
+- 🔍 Open to software development internships and fresher roles
 
 ## 🛠️ Technical Skills
 
