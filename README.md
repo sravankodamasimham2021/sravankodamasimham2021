@@ -47,12 +47,6 @@ A responsive developer portfolio showcasing my skills, education and projects.
 
 [Live Portfolio](https://sravankodamasimham2021.github.io/)
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sravankodamasimham2021&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sravankodamasimham2021&layout=compact&theme=tokyonight)
-
 ## 🤝 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sravankodamasimham)
