@@ -42,10 +42,13 @@ A responsive weather application featuring real-time weather information, city s
 [💻 Source Code](https://github.com/sravankodamasimham2021/Weather-Application) | [🚀 Live Demo](https://sravankodamasimham2021.github.io/Weather-Application/)
 
 
-### 🌐 Personal Portfolio
-A responsive developer portfolio showcasing my skills, education and projects.
 
-[Live Portfolio](https://sravankodamasimham2021.github.io/)
+### 🌐 Personal Portfolio
+
+A responsive, dark-themed developer portfolio built using HTML5, CSS3 and JavaScript. Features education, technical skills, project showcases and professional contact links. Hosted on GitHub Pages.
+
+[💻 Source Code](https://github.com/sravankodamasimham2021/sravankodamasimham2021.github.io) | [🚀 Live Demo](https://sravankodamasimham2021.github.io/)
+
 
 ## 🤝 Connect With Me
 
