@@ -1,7 +1,7 @@
 
 # Hi, I'm Sravan Kodamasimham 👋
 
-### B.Tech CSE 2027 | Aspiring Software Developer
+### B.Tech CSE 2027 | Aspiring Software Developer | Java, Python, JavaScript & SQL | Frontend Development | Open to Work
 
 I enjoy building responsive web applications and solving real-world problems through software development and machine learning.
 
