@@ -34,10 +34,13 @@ An intelligent agricultural analytics platform for crop yield prediction, diseas
 
 
 
-### 🌦️ Weather Application
-A web application for displaying weather information.
 
-[View Source Code](https://github.com/sravankodamasimham2021/Weather-Application)
+### 🌦️ Weather Application
+
+A responsive weather application featuring real-time weather information, city search and a 7-day forecast using the Open-Meteo API.
+
+[💻 Source Code](https://github.com/sravankodamasimham2021/Weather-Application) | [🚀 Live Demo](https://sravankodamasimham2021.github.io/Weather-Application/)
+
 
 ### 🌐 Personal Portfolio
 A responsive developer portfolio showcasing my skills, education and projects.
