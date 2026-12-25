@@ -28,11 +28,10 @@ I'm a Computer Science Engineering student at Bharath Institute of Higher Educat
 
 ### 🌾 AgriSense Cloud
 
-An intelligent agricultural analytics platform using machine learning for crop yield prediction, leaf disease detection and satellite-based vegetation analysis.
+An intelligent agricultural analytics platform for crop yield prediction, disease detection and satellite-based vegetation monitoring.
 
-**Tech Stack:** Python, Streamlit, TensorFlow, Scikit-learn, FastAPI
+[💻 Source Code](https://github.com/sravankodamasimham2021/AgriSense-Cloud) | [🚀 Live Demo](https://agrisense-cloud.streamlit.app/)
 
-[💻 View Source Code](https://github.com/sravankodamasimham2021/AgriSense-Cloud)
 
 
 ### 🌦️ Weather Application
